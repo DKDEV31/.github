@@ -1,0 +1,30 @@
+name: Bug Report
+description: Something isn't working as expected
+title: "[bug] "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Bug Description
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected Behavior
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual Behavior
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      placeholder: OS, version, tool version...
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs / Screenshots

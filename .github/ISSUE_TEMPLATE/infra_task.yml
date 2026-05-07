@@ -1,0 +1,25 @@
+name: Infra Task
+description: Infrastructure or IaC work
+title: "[infra] "
+labels: ["infra"]
+body:
+  - type: textarea
+    id: objective
+    attributes:
+      label: Objective
+  - type: textarea
+    id: resources
+    attributes:
+      label: Affected Resources
+  - type: textarea
+    id: plan
+    attributes:
+      label: Execution Plan
+  - type: textarea
+    id: risks
+    attributes:
+      label: Risks / Rollback
+  - type: textarea
+    id: success
+    attributes:
+      label: Success Criteria
